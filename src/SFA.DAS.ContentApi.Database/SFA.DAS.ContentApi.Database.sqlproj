@@ -102,4 +102,7 @@
   <ItemGroup>
     <None Include="Scripts\PostDeployment\NASA_Banner_2026.sql" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Scripts\PostDeployment\NAW_Banner_2027.sql" />
+  </ItemGroup>
 </Project>
