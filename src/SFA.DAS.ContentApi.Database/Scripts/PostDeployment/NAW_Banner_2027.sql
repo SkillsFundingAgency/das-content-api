@@ -18,7 +18,6 @@ BEGIN TRY
                                      </div>
                                      <div class="govuk-notification-banner__content">
                                          <h1 class="govuk-notification-banner__heading">National Apprenticeship Week</h1>
-                                         <p class="govuk-body">National Apprenticeship Week is 9 - 15 February 2026.</p>
 							             <p class="govuk-body">National Apprenticeship Week 2027 will run from 8 - 14 February - find out how to get involved and download the toolkit at <a href="https://naw.appawards.co.uk/" class="govuk-link" target="_blank" rel="noreferrer">National Apprenticeship Week</a></p>
                                       </div>
                                  </div>','2027-01-08','2027-02-15'
